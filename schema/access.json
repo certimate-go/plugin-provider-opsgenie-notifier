@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "opsgenie",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.opsgenie.access.apiKey",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "region",
+        "valueType": "select",
+        "labelKey": "plugin.opsgenie.access.region",
+        "default": "us",
+        "options": [
+          {
+            "value": "us",
+            "labelKey": "plugin.opsgenie.access.region.option.us"
+          },
+          {
+            "value": "eu",
+            "labelKey": "plugin.opsgenie.access.region.option.eu"
+          }
+        ]
+      }
+    ]
+  }
+}

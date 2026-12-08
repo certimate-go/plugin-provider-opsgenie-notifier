@@ -1,0 +1,14 @@
+{
+  "plugin.opsgenie.name": "Opsgenie",
+  "plugin.opsgenie.description": "Create alerts in Opsgenie.",
+  "plugin.opsgenie.access.apiKey": "API key",
+  "plugin.opsgenie.access.region": "API region",
+  "plugin.opsgenie.access.region.option.us": "United States",
+  "plugin.opsgenie.access.region.option.eu": "Europe",
+  "plugin.opsgenie.notify.priority": "Priority",
+  "plugin.opsgenie.notify.priority.option.P1": "P1",
+  "plugin.opsgenie.notify.priority.option.P2": "P2",
+  "plugin.opsgenie.notify.priority.option.P3": "P3",
+  "plugin.opsgenie.notify.priority.option.P4": "P4",
+  "plugin.opsgenie.notify.priority.option.P5": "P5"
+}

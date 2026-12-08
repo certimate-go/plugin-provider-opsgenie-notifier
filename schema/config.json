@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "opsgenie",
+  "category": "notify",
+  "schema": {
+    "columns": [
+      {
+        "name": "priority",
+        "valueType": "select",
+        "labelKey": "plugin.opsgenie.notify.priority",
+        "default": "P5",
+        "options": [
+          {
+            "value": "P1",
+            "labelKey": "plugin.opsgenie.notify.priority.option.P1"
+          },
+          {
+            "value": "P2",
+            "labelKey": "plugin.opsgenie.notify.priority.option.P2"
+          },
+          {
+            "value": "P3",
+            "labelKey": "plugin.opsgenie.notify.priority.option.P3"
+          },
+          {
+            "value": "P4",
+            "labelKey": "plugin.opsgenie.notify.priority.option.P4"
+          },
+          {
+            "value": "P5",
+            "labelKey": "plugin.opsgenie.notify.priority.option.P5"
+          }
+        ]
+      }
+    ]
+  }
+}

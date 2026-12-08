@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "opsgenie",
+  "binary": "opsgenie.exe",
+  "capability": "notify",
+  "description": "Create alerts in Opsgenie.",
+  "display_name_key": "plugin.opsgenie.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "opsgenie",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}
